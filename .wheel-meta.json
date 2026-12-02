@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1066,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-109",
+  "project": "mortgage-broker-north-brisbane-fees-explained-d071113eca102bf03",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-153",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage broker north brisbane fees explained",
+  "intended_url": "https://sitesau.github.io/homeloanbrokernorthbrisbane-109/",
+  "tier": "T2",
+  "writeback_nonce": "98d4cb405d910b1f",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/mortgage-broker-north-brisbane-documents-needed-80375390d24b87d/",
+      "anchor": "a guide to mortgage broker north brisbane documents needed",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
